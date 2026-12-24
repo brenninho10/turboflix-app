@@ -1,103 +1,16 @@
 {
+ "versao": 2,
  "espera": 5,
+ "gratis": {
+  "texto": "Novos conteúdos gratuitos em breve."
+ },
+ "suporte": {
+  "whats": "5522997656757",
+  "aviso": "Fale com o nosso suporte no WhatsApp."
+ },
+ "aparencia": {
+  "cor": ""
+ },
  "anuncios": [],
- "titulos": [
-  {
-   "id": "sintel",
-   "t": "Sintel",
-   "url": "https://archive.org/download/Sintel/sintel-2048-stereo.mp4",
-   "img": "https://archive.org/download/Sintel/Poster.jpg",
-   "ano": 2010,
-   "syn": "Uma jovem atravessa terras geladas para reencontrar o filhote de dragão que criou.",
-   "credito": "© Blender Foundation. Licença CC BY 3.0.",
-   "kids": false
-  },
-  {
-   "id": "sprite",
-   "t": "Sprite Fright",
-   "url": "https://archive.org/download/sprite-fright/Sprite%20Fright%20-%20Open%20Movie%20by%20Blender%20Studio-804p.mp4",
-   "img": "https://archive.org/download/sprite-fright/sprite-fright.thumbs/Sprite%20Fright%20-%20Open%20Movie%20by%20Blender%20Studio-804p_000177.jpg",
-   "ano": 2021,
-   "syn": "Um grupo de adolescentes entra na floresta e irrita criaturas nada simpáticas.",
-   "credito": "© Blender Studio. Licença CC BY 4.0.",
-   "kids": false,
-   "faixa": true
-  },
-  {
-   "id": "cosmos",
-   "t": "Cosmos Laundromat",
-   "url": "https://archive.org/download/CosmosLaundromatFirstCycle/Cosmos%20Laundromat%20-%20First%20Cycle%20%281080p%29.mp4",
-   "img": "https://archive.org/download/CosmosLaundromatFirstCycle/CosmosLaundromatFirstCycle.thumbs/Cosmos%20Laundromat%20-%20First%20Cycle%20%281080p%29_000195.jpg",
-   "ano": 2015,
-   "syn": "Em uma ilha deserta, a ovelha Franck recebe uma proposta que muda a sua vida.",
-   "credito": "© Blender Foundation. Licença CC BY 4.0.",
-   "kids": false,
-   "faixa": true
-  },
-  {
-   "id": "tears",
-   "t": "Tears of Steel",
-   "url": "https://archive.org/download/Tears-of-Steel/tears_of_steel_1080p.mp4",
-   "img": "https://archive.org/download/Tears-of-Steel/tos-poster.jpg",
-   "ano": 2012,
-   "syn": "Em Amsterdã, um grupo tenta refazer o passado para salvar o mundo de robôs.",
-   "credito": "© Blender Foundation. Licença CC BY 3.0.",
-   "kids": false
-  },
-  {
-   "id": "bunny",
-   "t": "Big Buck Bunny",
-   "url": "https://archive.org/download/BigBuckBunny_124/Content/big_buck_bunny_720p_surround.mp4",
-   "img": "https://archive.org/download/BigBuckBunny_124/BigBuckBunny_124.thumbs/Content/big_buck_bunny_720p_surround_000075.jpg",
-   "ano": 2008,
-   "syn": "Um coelho enorme e gentil resolve dar o troco em três roedores encrenqueiros.",
-   "credito": "© Blender Foundation. Licença CC BY 3.0.",
-   "kids": true,
-   "faixa": true
-  },
-  {
-   "id": "cam1",
-   "t": "Caminandes 1: Llama Drama",
-   "url": "https://archive.org/download/Caminandes1LlamaDrama/01_llama_drama_1080p.mp4",
-   "img": "https://archive.org/download/Caminandes1LlamaDrama/Caminandes1LlamaDrama.thumbs/01_llama_drama_1080p_000054.jpg",
-   "ano": 2013,
-   "syn": "A lhama Koro só quer atravessar a estrada.",
-   "credito": "© Pablo Vazquez, Blender Foundation. Licença CC BY 3.0.",
-   "kids": true,
-   "faixa": true
-  },
-  {
-   "id": "cam2",
-   "t": "Caminandes 2: Gran Dillama",
-   "url": "https://archive.org/download/Caminandes2GranDillama/02_gran_dillama_1080p.mp4",
-   "img": "https://archive.org/download/Caminandes2GranDillama/Caminandes2GranDillama.thumbs/02_gran_dillama_1080p_000001.jpg",
-   "ano": 2013,
-   "syn": "Koro descobre que a comida está do outro lado da cerca elétrica.",
-   "credito": "© Pablo Vazquez, Blender Foundation. Licença CC BY 3.0.",
-   "kids": true,
-   "faixa": true
-  },
-  {
-   "id": "cam3",
-   "t": "Caminandes 3: Llamigos",
-   "url": "https://archive.org/download/CaminandesLlamigos/Caminandes_%20Llamigos-1080p.mp4",
-   "img": "https://archive.org/download/CaminandesLlamigos/CaminandesLlamigos.thumbs/Caminandes_%20Llamigos-1080p_000117.jpg",
-   "ano": 2016,
-   "syn": "No inverno, Koro disputa as últimas frutinhas com um pinguim.",
-   "credito": "© Blender Foundation. Licença CC BY 3.0.",
-   "kids": true,
-   "faixa": true
-  },
-  {
-   "id": "elephants",
-   "t": "Elephants Dream",
-   "url": "https://archive.org/download/ElephantsDream/ed_hd.mp4",
-   "img": "https://archive.org/download/ElephantsDream/ElephantsDream.thumbs/ed_1024_000450.jpg",
-   "ano": 2006,
-   "syn": "Dois homens exploram uma máquina gigante que cada um enxerga de um jeito.",
-   "credito": "© Blender Foundation. Licença CC BY 3.0.",
-   "kids": false,
-   "faixa": true
-  }
- ]
+ "titulos": []
 }
